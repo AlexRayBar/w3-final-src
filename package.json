@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource/luckiest-guy": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",

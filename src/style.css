@@ -2,6 +2,15 @@
 
 @import "lucide-static/font/lucide.css";
 
+@import "@fontsource/luckiest-guy";
+
+
+
 @plugin "daisyui" {
   themes: all;
+}
+
+@theme {
+  --font-sans: "Luckiest Guy", serif;
+  
 }
