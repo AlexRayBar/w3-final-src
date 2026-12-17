@@ -11,6 +11,14 @@
 }
 
 
+@custom-variant dark (
+  &:where(
+    [data-theme="forest"],
+    [data-theme="forest"] *,
+    :root:has(input.theme-controller[value="forest"]:checked),
+    :root:has(input.theme-controller[value="forest"]:checked) *
+  )
+);
 
 @plugin "daisyui/theme" {
   name: "forest";
@@ -37,7 +45,7 @@
   --color-warning-content: oklch(0% 0 0);
   --color-error: oklch(71.76% 0.221 22.18);
   --color-error-content: oklch(0% 0 0);
-  --radius-selector: 0.25rem;
+  --radius-selector: 2rem;
   --radius-field: 0.25rem;
   --radius-box: 0.25rem;
   --size-selector: 0.25rem;
@@ -46,6 +54,7 @@
   --depth: 0;
   --noise: 0;
 }
+
 
 
 

@@ -1,32 +1,113 @@
 import gsap from "gsap"
-import { Overwrite } from "gsap/gsap-core";
+import { ScrollTrigger } from "gsap/ScrollTrigger"
 
-gsap.registerPlugin(Overwrite);
+gsap.registerPlugin(ScrollTrigger)
 
-export function gsapAnimations(){
 
-    Zone.addEventListener("mousemove", (e) => {
-        const rect = zone.getBoundingClientRect();
-        const x = gsap.utils.mapRange(rect.left, rect.right, -rect.width / 2, rect.width / 2, e.clientX);
-        const y = gsap.utils.mapRange(rect.top, rect.bottom, -rect.height / 2, rect.height / 2, e.clientY);
-const playButton = document.getElementById("play_button");
-        gsap.to(playButton, {
 
-            x: x * strength,
-            y: y * strength,
-            duration: 0.4,
-            ease: "power2.out",
-            overwrite: true
-        });
-    });
+export function gsapAnimations() {
 
-    zone.addEventListener("mouseleave", () => {
-        gsap.to(playButton, {
-            x: 0,
-            y: 0,
-            duration: 0.7,
-            ease: "elastic.out(1, 0.4)",
-            overwrite: true
-        });
-    });
+    gsap.timeline()
+        .from(".ImageJeu", {
+            x: "70vw",
+            duration: 1.5,
+            ease: "power4.out"
+        })
+        .from(".GameTitle", {
+            x: "-70vw",
+            duration: 1.5,
+            ease: "power4.out"
+        }, "<");
+
+    gsap.from(".TitleLancement", {
+
+        y: 100,
+        opacity: 0,
+        duration: 1.5,
+
+        scrollTrigger: {
+            trigger: ".TitleLancement",
+            start: "top 90%",
+            toggleActions: "play none none reverse",
+
+        }
+    })
+
+    gsap.from(".TextDateSortie", {
+
+        x: 400,
+        opacity: 0,
+        duration: 1.5,
+
+        scrollTrigger: {
+            trigger: ".TextDateSortie",
+            start: "top 90%",
+            toggleActions: "play none none reverse"
+        }
+    })
+
+    gsap.from(".TextDateDec", {
+
+        x: -400,
+        opacity: 0,
+        duration: 1.5,
+
+        scrollTrigger: {
+            trigger: ".TextDateDec",
+            start: "top 70%",
+            toggleActions: "play none none reverse"
+        }
+    })
+
+    gsap.from(".TitlePlateformes", {
+
+        opacity: 0,
+        duration: 1.5,
+
+        scrollTrigger: {
+            trigger: ".TitlePlateformes",
+            start: "top 70%",
+            toggleActions: "play none none reverse"
+        }
+    })
+
+    gsap.from(".Card1", {
+
+        x: -400,
+        opacity: 0,
+        duration: 1.5,
+
+        scrollTrigger: {
+            trigger: ".Card1",
+            start: "top 60%",
+            toggleActions: "play none none reverse"
+        }
+    })
+
+    gsap.from(".Card2", {
+
+        x: 400,
+        opacity: 0,
+        duration: 1.5,
+
+        scrollTrigger: {
+            trigger: ".Card2",
+            start: "top 60%",
+            toggleActions: "play none none reverse"
+        }
+    })
+
+    gsap.from(".DivideOu", {
+
+        opacity: 0,
+        duration: 1.5,
+
+        scrollTrigger: {
+            trigger: ".DivideOu",
+            start: "top 80%",
+            toggleActions: "play none none reverse"
+        }
+    })
+
+
 }
