@@ -1,5 +1,5 @@
 import './style.css'
-
+import "./contact.js"
 
 
 
@@ -32,4 +32,4 @@ interrupteur.addEventListener("change", () => {
   } else {
     localStorage.setItem('theme', 'light')
   }
-})
+}) 

@@ -1,8 +1,9 @@
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
+import { ScrambleTextPlugin } from "gsap/ScrambleTextPlugin"
 
 gsap.registerPlugin(ScrollTrigger)
-
+gsap.registerPlugin(ScrambleTextPlugin)
 
 
 export function gsapAnimations() {
@@ -16,6 +17,12 @@ export function gsapAnimations() {
         .from(".GameTitle", {
             x: "-70vw",
             duration: 1.5,
+            ease: "power4.out"
+        }, "<")
+        .from(".btn", {
+
+            opacity: 0,
+            duration: 2.5,
             ease: "power4.out"
         }, "<");
 
@@ -109,5 +116,63 @@ export function gsapAnimations() {
         }
     })
 
+
+    gsap.to(".scramble-title", {
+        duration: 1.5,
+        scrambleText: {
+            text: "En Route!",
+            chars: "upperCase",
+            revealDelay: 0.5
+        }
+    })
+
+    gsap.from(".level_1", {
+        x: -200,
+        opacity: 0,
+        duration: 1.5,
+        ease: "power3.out",
+        scrollTrigger: {
+            trigger: ".level_1",
+            start: "top 80%",
+            toggleActions: "play none none reverse"
+        }
+    });
+
+    gsap.from(".level_2", {
+        x: 200,
+        opacity: 0,
+        duration: 1.5,
+        ease: "power3.out",
+        scrollTrigger: {
+            trigger: ".level_2",
+            start: "top 80%",
+            toggleActions: "play none none reverse"
+        }
+    });
+
+    
+    gsap.from(".level_3", {
+        x: -200,
+        opacity: 0,
+        duration: 1.5,
+        ease: "power3.out",
+        scrollTrigger: {
+            trigger: ".level_3",
+            start: "top 80%",
+            toggleActions: "play none none reverse"
+        }
+    });
+
+    gsap.from(".kbd", {
+    y: 100,
+    opacity: 0,
+    duration: 0.8,
+    ease: "power3.out",
+    scrollTrigger: {
+        trigger: ".kbd",
+        start: "top 80%",
+        toggleActions: "play none none reverse"
+    }
+});
 
 }

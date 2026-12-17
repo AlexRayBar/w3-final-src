@@ -8,7 +8,7 @@
   <title>Home</title>
 </head>
 
-<body>
+<body data-barba="wrapper">
   <div id="app"></div>
   <script type="module" src="/src/main.js"></script>
 
@@ -17,7 +17,7 @@
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <a href="./index.html" class="inline-flex items-center px-2">
-          <img src="/src/assets/images/logo_enroute.webp" alt="En Route!" class="h-12 w-auto" />
+          <img src="/src/assets/images/logo_enroute.webp" loading="lazy" alt="En Route!" class="h-12 w-auto" />
         </a>
       </div>
 
@@ -75,13 +75,13 @@
     </div>
 
   </header>
-  <main>
+  <main data-barba="container">
     <div class="hero bg-base-200 min-h-screen">
       <div class="hero-content w-full max-w-none flex-col lg:flex-row-reverse lg:justify-between p-10">
 
 
         <div class="ImageJeu"><div class=" aura aura-xl aura-gold">
-          <img alt="Jouez En Route" src="./src/assets/images/en-route-horizontal.avif" class=" w-4xl rounded-xl" />
+          <img alt="Jouez En Route" src="./src/assets/images/en-route-horizontal.avif" loading="lazy" class=" w-4xl rounded-xl" />
         </div></div>
 
 
@@ -98,11 +98,11 @@
     <section class="bg-base-200 py-12 flex flex-col">
 
       <div class="TitleLancement flex items-center justify-center">
-        <h1 class="text-5xl font-bold mr-200">Lancement du jeu</h1>
+        <h1 class="text-5xl font-bold mr-200 ">Lancement du jeu</h1>
       </div>
       <div class="flex flex-col ml-250 my-50">
         <h2 class="TextDateSortie text-4xl font-bold text-center">Date de sortie :</h2>
-        <p class="TextDateDec text-3xl text-center underline mt-5">10 Décembre 2026</p>
+        <p class="TextDateDec text-3xl text-center underline mt-5 text-primary">10 Décembre 2026</p>
       </div>
 
       <div>
@@ -114,7 +114,7 @@
             <img src="/src/assets/images/Logo_Windows_11.webp" alt="Windows Logo" class="h-36 w-auto" />
 
           </div>
-          <div class="divider divider-horizontal text-2xl">Ou</div>
+          <div class="DivideOu divider divider-horizontal text-2xl text-primary">Ou</div>
           <div class="Card2 card bg-base-300 rounded-box h-70 grow place-items-center justify-center shadow-xl">
             <h1 class="text-4xl">Mac</h1>
             <img src="/src/assets/images/Apple_logo.webp" alt="Mac Logo" class="h-36 w-auto block dark:hidden" />

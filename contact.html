@@ -59,7 +59,32 @@
     </div>
 
   </header>
-  <main></main>
+  <main>
+
+    
+<form id="formulaire-contact" class="flex flex-col gap-4 max-w-2xl w-full mx-auto my-12 bg-base-300 p-8 rounded-xl">
+
+  <label class="floating-label">
+    <span>Courriel</span>
+    <input type="email" name="courriel" placeholder="nom@exemple.com" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Sujet</span>
+    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Message</span>
+    <textarea name="message" placeholder="Message" class="textarea w-full min-h-40" required></textarea>
+  </label>
+
+  <button type="submit" class="btn btn-primary">Envoyer</button>
+
+  <div id="retour-envoi" role="alert"></div>
+</form>
+
+  </main>
   <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
     <p>Projet étudiant réalisé par Alexander Rayner-Barcelli. <br> Techniques d'intégration multimédia, Collège
       Montmorency. <br> Non affilié aux titulaires des droits.</p>

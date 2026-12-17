@@ -1,21 +1,23 @@
 <!doctype html>
 <html data-theme="lemonade" lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/src/assets/images/favicon_jeu_bien.avif" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jeu</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-   
- <header>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/src/assets/images/favicon_jeu_bien.avif" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeu</title>
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+
+  <header>
 
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <a href="./jeu.html" class="inline-flex items-center px-2">
-          <img src="/src/assets/images/logo_enroute.webp" alt="En Route!" class="h-12 w-auto" />
+          <img src="/src/assets/images/logo_enroute.webp" loading="lazy" alt="En Route!" class="h-12 w-auto" />
         </a>
       </div>
 
@@ -46,19 +48,234 @@
           </svg>
         </label>
         <label class="toggle text-base-content">
-  <input type="checkbox" value="forest" class="theme-controller" />
+          <input type="checkbox" value="forest" class="theme-controller" />
 
-  <svg aria-label="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></g></svg>
+          <svg aria-label="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </g>
+          </svg>
 
-  <svg aria-label="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></g></svg>
+          <svg aria-label="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </g>
+          </svg>
 
-</label>
+        </label>
       </div>
     </div>
 
   </header>
-<main></main>
-<footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+
+
+
+
+
+  <main>
+
+
+    <div class=" flex flex-col m-5 ">
+      <h1 class="scramble-title text-5xl text-center">En Route!</h1>
+
+    </div>
+
+    <div class="flex flex-col items-center justify-center gap-8 p-4">
+      <div class="hover-3d">
+        <!-- content -->
+        <figure class="w-150 rounded-2xl">
+          <img src="./src/assets/images/en_route_3d_card.webp" alt="Tailwind CSS 3D card" />
+        </figure>
+        <!-- 8 empty divs needed for the 3D effect -->
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+
+
+
+    <div>
+      <h1 class="text-4xl font-bold text-center my-4">Concept</h1>
+      <p class="text-2xl text-center p-4">
+        En Route! est un jeu d'aventure et de livraison en 3D low-poly dans lequel le joueur incarne un livreur qui
+        doit effectuer différentes missions de livraison à travers plusieurs environnements.
+      </p>
+      <p class="text-2xl text-center p-4">
+        Le joueur travaille comme livreur pour un service de livraison. Son objectif est de préparer les colis, de les
+        transporter jusqu'à leur destination et de relever différents défis pour accomplir ses missions.
+      </p>
+      <img src="./src/assets/images/concept_du_jeu.webp" alt="Concept du jeu" class="rounded-2xl w-full m-4" />
+    </div>
+
+
+
+
+
+    <div class="px-20">
+      <div class="level_1 card bg-base-100 w-full shadow-sm flex flex-row my-4 border border-primary rounded-2xl">
+        <div class="card-body">
+          <h2 class="card-title">Niveau 1</h2>
+          <p>le joueur doit récupérer et placer les colis dans son camion avant de commencer sa livraison.</p>
+
+        </div>
+        <figure>
+          <img class="rounded-2xl w-150" src="./src/assets/images/level_1.webp" alt="Niveau 1" />
+        </figure>
+      </div>
+      <div class="level_2 card bg-base-100 w-full shadow-sm flex flex-row-reverse my-4 border border-primary rounded-2xl">
+
+        <div class="card-body">
+          <h2 class="card-title">Niveau 2</h2>
+          <p>le joueur conduit son camion sur une route en évitant les autres voitures. La vitesse augmente
+            progressivement, ce qui rend le parcours de plus en plus difficile.</p>
+
+        </div>
+        <figure>
+          <img class="rounded-2xl w-200" src="./src/assets/images/level_2.webp" alt="Niveau 2" />
+        </figure>
+
+      </div>
+      <div class="level_3 card bg-base-100 w-full shadow-sm flex flex-row my-4 border border-primary rounded-2xl">
+        <div class="card-body">
+          <h2 class="card-title">Niveau 3</h2>
+          <p>le joueur doit traverser un parcours d'obstacles dans un environnement dangereux, notamment avec de la
+            lave, afin de compléter sa mission.</p>
+        </div>
+        <figure>
+          <img class="rounded-2xl w-200" src="./src/assets/images/level_3.webp" alt="Niveau 3" />
+        </figure>
+      </div>
+    </div>
+
+
+
+    <div class="px-40 py-10">
+      <div class="flex flex-col items-center gap-6 p-6 border border-primary rounded-2xl">
+
+        <h1 class="text-3xl font-bold">Contrôles du jeu</h1>
+
+
+        <div class="keys flex flex-col gap-2">
+
+
+          <div class="flex gap-2">
+            <kbd class="kbd kbd-xl opacity-0">Esc</kbd>
+            <kbd class="kbd kbd-xl ">1</kbd>
+            <kbd class="kbd kbd-xl opacity-0">2</kbd>
+            <kbd class="kbd kbd-xl opacity-0">3</kbd>
+            <kbd class="kbd kbd-xl opacity-0">4</kbd>
+            <kbd class="kbd kbd-xl opacity-0">5</kbd>
+            <kbd class="kbd kbd-xl opacity-0">6</kbd>
+            <kbd class="kbd kbd-xl opacity-0">7</kbd>
+            <kbd class="kbd kbd-xl opacity-0">8</kbd>
+            <kbd class="kbd kbd-xl opacity-0">9</kbd>
+            <kbd class="kbd kbd-xl opacity-0">0</kbd>
+            <kbd class="kbd kbd-xl opacity-0">-</kbd>
+            <kbd class="kbd kbd-xl opacity-0">=</kbd>
+            <kbd class="kbd kbd-xl opacity-0">⌫</kbd>
+          </div>
+
+
+          <div class="flex gap-2">
+            <kbd class="kbd kbd-xl opacity-0">Tab</kbd>
+            <kbd class="kbd kbd-xl ">Q</kbd>
+            <kbd class="kbd kbd-xl">W</kbd>
+            <kbd class="kbd kbd-xl ">E</kbd>
+            <kbd class="kbd kbd-xl opacity-0">R</kbd>
+            <kbd class="kbd kbd-xl opacity-0">T</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Y</kbd>
+            <kbd class="kbd kbd-xl opacity-0">U</kbd>
+            <kbd class="kbd kbd-xl opacity-0">I</kbd>
+            <kbd class="kbd kbd-xl opacity-0">O</kbd>
+            <kbd class="kbd kbd-xl opacity-0">P</kbd>
+            <kbd class="kbd kbd-xl opacity-0">[</kbd>
+            <kbd class="kbd kbd-xl opacity-0">]</kbd>
+          </div>
+
+
+          <div class="flex gap-2">
+            <kbd class="kbd kbd-xl opacity-0">Caps</kbd>
+            <kbd class="kbd kbd-xl ">A</kbd>
+            <kbd class="kbd kbd-xl ">S</kbd>
+            <kbd class="kbd kbd-xl ">D</kbd>
+            <kbd class="kbd kbd-xl ">F</kbd>
+            <kbd class="kbd kbd-xl opacity-0">G</kbd>
+            <kbd class="kbd kbd-xl opacity-0">H</kbd>
+            <kbd class="kbd kbd-xl opacity-0">J</kbd>
+            <kbd class="kbd kbd-xl opacity-0">K</kbd>
+            <kbd class="kbd kbd-xl opacity-0">L</kbd>
+            <kbd class="kbd kbd-xl opacity-0">;</kbd>
+            <kbd class="kbd kbd-xl opacity-0">'</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Enter</kbd>
+          </div>
+
+
+          <div class="flex gap-2">
+            <kbd class="kbd kbd-xl opacity-0">Shift</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Z</kbd>
+            <kbd class="kbd kbd-xl opacity-0">X</kbd>
+            <kbd class="kbd kbd-xl opacity-0">C</kbd>
+            <kbd class="kbd kbd-xl opacity-0">V</kbd>
+            <kbd class="kbd kbd-xl opacity-0">B</kbd>
+            <kbd class="kbd kbd-xl opacity-0">N</kbd>
+            <kbd class="kbd kbd-xl opacity-0">M</kbd>
+            <kbd class="kbd kbd-xl opacity-0">,</kbd>
+            <kbd class="kbd kbd-xl opacity-0">.</kbd>
+            <kbd class="kbd kbd-xl opacity-0">/</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Shift</kbd>
+          </div>
+
+
+          <div class="flex gap-2 justify-center">
+            <kbd class="kbd kbd-xl opacity-0">Ctrl</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Alt</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Cmd</kbd>
+            <kbd class="kbd kbd-xl opacity-0 w-48">Space</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Cmd</kbd>
+            <kbd class="kbd kbd-xl opacity-0">Alt</kbd>
+          </div>
+        </div>
+
+
+        <div class="flex items-center gap-2">
+
+          <kbd class="kbd kbd-xl">Espace</kbd>
+
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+
+
+
+  </main>
+
+
+
+
+
+
+
+
+  <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
     <p>Projet étudiant réalisé par Alexander Rayner-Barcelli. <br> Techniques d'intégration multimédia, Collège
       Montmorency. <br> Non affilié aux titulaires des droits.</p>
 
@@ -66,5 +283,6 @@
 
 
 
-  </body>
+</body>
+
 </html>
